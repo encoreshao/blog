@@ -18,7 +18,7 @@ export async function GET(context: APIContext) {
   const lines = [
     "# Encore Shao — Personal Blog",
     "",
-    "> Personal blog of Encore Shao, an AI engineer and product builder based in Shanghai. Writing on Rails/Ruby engineering, agentic AI systems, open-source gems, and lessons from shipping production software.",
+    "> Personal blog of Encore Shao, an AI-native builder and engineering leader based in Shanghai. Writing on agentic AI systems, Rails/Ruby engineering, open-source gems, and lessons from shipping production software.",
     "",
     "This is a bilingual site (English and Chinese). Each article below is a standalone Markdown-rendered page. See /llms-full.txt for the complete text of every article in one file.",
     "",

@@ -8,16 +8,16 @@ const { lang, postCount } = Astro.props;
 
 const content = {
   en: {
-    role: 'AI Engineer & Product Builder',
-    bio: 'Full-stack engineer at Ekohe since 2011. I build AI-powered systems — LLM-integrated products, agentic workflows, and the data infrastructure that keeps them reliable. Open source author with a bias for shipping things that actually get used.',
+    role: 'AI-Native Builder | Engineering Leader | Agentic AI & Personal AGI',
+    bio: 'I build AI-native products, autonomous agent systems, and intelligent workflows. At Ekohe since 2011, and an open source author with a bias for shipping things that actually get used.',
     github: 'GitHub',
     linkedin: 'LinkedIn',
     site: 'icmoc.com',
     location: 'Shanghai, China',
   },
   zh: {
-    role: 'AI 工程师 & Product Builder',
-    bio: '2011 年起在 Ekohe 做全栈工程。专注构建 AI 驱动的系统——LLM 集成产品、Agentic 工作流，以及支撑它们可靠运行的数据基础设施。开源项目作者，偏好做真正被人使用的东西。',
+    role: 'AI-Native Builder | 工程负责人 | Agentic AI & Personal AGI',
+    bio: '构建 AI 原生产品、自主 Agent 系统和智能工作流。2011 年起就职于 Ekohe，也是开源项目作者，偏好做真正被人使用的东西。',
     github: 'GitHub',
     linkedin: 'LinkedIn',
     site: 'icmoc.com',
@@ -27,9 +27,11 @@ const content = {
 
 const skillGroups = [
   {
-    label: lang === 'en' ? 'AI & Agents' : 'AI 与 Agent',
+    label: lang === 'en' ? 'Focus' : '专注方向',
     type: 'ai',
-    tags: ['LLM', 'AI Agents', 'MCP', 'RAG', 'pgvector', 'Multi-Agent'],
+    tags: lang === 'en'
+      ? ['Agentic AI & Multi-Agent Systems', 'Personal AI & Persistent Memory', 'AI Engineering & Developer Productivity', 'MCP & AI Infrastructure', 'Enterprise AI Automation']
+      : ['Agentic AI 与多 Agent 系统', '个人 AI 与持久记忆', 'AI 工程与开发者效率', 'MCP 与 AI 基础设施', '企业 AI 自动化'],
   },
   {
     label: lang === 'en' ? 'Engineering' : '工程',
@@ -312,7 +314,7 @@ const t = content[lang];
     min-width: 96px;
     padding-top: 4px;
   }
-  .skill-tags { display: flex; gap: 7px; flex-wrap: wrap; }
+  .skill-tags { flex: 1; display: flex; gap: 7px; flex-wrap: wrap; }
   .skill-tag {
     font-size: 11px;
     font-weight: 500;
