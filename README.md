@@ -204,6 +204,7 @@ ssh blog.icmoc.com "sudo mkdir -p /var/www/blog && sudo chown encore:www-data /v
 | 15 | Removing the NotebookLM Watermark Without Wrecking the Slide | 怎么把 NotebookLM 生成的水印干净地去掉 |
 | 16 | LoopX: A Quiet Teammate on My Mac That Works the Queue | LoopX：住在我 Mac 里的安静同事，替我过一遍 issue、邮箱和简报 |
 | 17 | 91 AI Tools, One Question: What Should I Try First? | 91 个 AI 工具，只回答一个问题：先试哪个？ |
+| 18 | Building a Personal AI Operating System | 搭一套自己的 AI 操作系统 |
 
 ---
 
